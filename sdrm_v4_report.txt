@@ -1,0 +1,37 @@
+========================================================================
+     SMART DISASTER & RESCUE MANAGEMENT (SDRM v4.5) - LIVE REPORT
+     Generated : 2026-12-15 06:37:54
+========================================================================
+[CENTRAL ALERT]: DisEye is Totally Functional Now!
+
+--- OVERALL COMMAND SUMMARY ---
+Total Incidents  : 20 | Active : 19 | High Risk : 12 | Resolution : 5%
+Shelter Load     : 1620 / 2600 (62%) | Full Shelters : 1 | Dynamic Modules : 3
+Missing Open     : 2 | Call Center Open : 3 | Active Volunteers : 2
+
+--- ACTIVE DISASTER MODULES BREAKDOWN ---
+Module                 | Category           | Total | Active | High | Res%
+------------------------------------------------------------------------
+Flood Management       | Natural            |    17 |     16 |   11 |   5%
+Cyclone                | Health / Biological Pandemic |     2 |      2 |    1 |   0%
+Corona Virus           | Health / Biological Pandemic |     0 |      0 |    0 | 100%
+Nipah Virus            | Health / Biological Pandemic |     1 |      1 |    0 |   0%
+
+--- FLOOD SHELTER LIVE OCCUPANCY ---
+#1  Sylhet Govt High School Shelter | Mirabazar Sylhet     |  180/500  ( 36%) | Available
+#2  Sunamganj Sadar Cyclone Shelter | Sadar Hospital Road Sunamganj |  310/350  ( 88%) | Limited
+#3  Feni Central Flood Relief Center | Station Road Feni    |  400/400  (100%) | Full
+#4  Kurigram Collectorate Shelter | Chilmari Road Kurigram |  165/450  ( 36%) | Available
+#5  Cumilla Victoria College Relief Camp | Kandirpar Cumilla    |  470/600  ( 78%) | Limited
+#6  Khulna Polder-32 Emergency Center | Dacope Upazila Khulna |   95/300  ( 31%) | Available
+
+--- RECENT SYSTEM AUDIT ACTIVITY (LAST 8 EVENTS) ---
+[2026-12-14 22:30:29] admin            : Logged out
+[2026-12-14 22:30:27] admin            : Modified Feature Visibility
+[2026-12-14 22:30:08] admin            : Logged into SDRM
+[2026-12-14 22:30:03] use1             : Logged out
+[2026-12-14 22:28:26] use1             : Logged into SDRM
+[2026-12-14 22:27:37] System           : Exported SDRM v4.5 Summary Report (TXT)
+[2026-12-14 22:25:02] use1             : Logged out
+[2026-12-14 22:13:46] System           : Exported SDRM v4.5 Summary Report (TXT)
+========================================================================

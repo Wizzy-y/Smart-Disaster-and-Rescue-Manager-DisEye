@@ -1,0 +1,3 @@
+Cyclone,Health / Biological Pandemic
+Corona Virus,Health / Biological Pandemic
+Nipah Virus,Health / Biological Pandemic

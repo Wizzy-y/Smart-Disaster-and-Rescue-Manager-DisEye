@@ -1,0 +1,5 @@
+1001|volunteer_01|Tanvir Ahmed|01711-223344|Sylhet|First Aid, Boat Rescue, Fogging|Available|Approved
+1002|sadia_vol|Sadia Islam|01819-556677|Dhaka|Medical Triage, Fire Aid, Logistics|On Mission|Approved
+1003|mahmud_vol|Mahmudul Hasan|01912-334455|Feni|Swift-Water Rescue, Shelter Ops|Available|Approved
+1004|rafi_citizen|Rafiul Hasan|01622-889900|Chattogram|Swimming, Crowd Control, Cooking|Available|Pending Approval
+1005|Ezio|EzioAuditore|ItalianPassport|Italy|General Disaster Response|Available|Approved

@@ -1,0 +1,3 @@
+TRN-ONL-2104|401|Emergency CPR & First-Aid Basics (Webinar)|0|volunteer_01|Tanvir Ahmed|01711-223344|FREE|0.00|Completed|2026-12-02
+TRN-OFF-7412|403|Hands-On Swift-Water Flood Rescue Bootcamp|1|sadia_vol|Sadia Islam|01819-556677|bKash|500.00|Enrolled|2026-12-04
+TRN-OFF-7489|404|Fire Extinguisher & Burn Evacuation Drill|1|volunteer_01|Tanvir Ahmed|01711-223344|Nagad|350.00|Enrolled|2026-12-05

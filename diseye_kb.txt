@@ -1,0 +1,4 @@
+SOFTWARE: Smart Disaster & Rescue Management (SDRM v2.5) built in C by DIU SWE Team (Ovi, Rodela, Fatiha).
+MODULES: Flood Management (Shelters, SOS Queue, Missing Persons, Danger Zones, Historical Infographic, Embankment/Badh Repair Tracker), Dengue Health, Fire Hazards, Dynamic Disaster Modules, BMD Weather & River Level Monitor, Donation Payment Gateway (bKash/Nagad/Rocket/Card), Survival Kit Calculator, and HTML Report Export.
+BANGLADESH HELPLINES: 999 (National Emergency Police/Fire/Ambulance), 1090 (Weather & Cyclone IVR), 16163 (Fire Service), 16263 (Health/Dengue), 333 (Govt Info & Relief).
+SAFETY RULES: During floods move to high shelters, turn off electricity, drink boiled/Halotab water, keep ORS and dry food. During fire stay low under smoke and call 999/16163. For dengue remove stagnant water and seek care if fever/platelets drop.

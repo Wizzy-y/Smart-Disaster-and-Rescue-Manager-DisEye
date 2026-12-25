@@ -1,0 +1,3 @@
+601|volunteer_01|Dengue|Breeding Spot|Mirpur-10|Block C, House 14 Rooftop|Uncovered water tank with active Aedes larvae|High|Applied larvicide & warned owner
+602|sadia_vol|Dengue|Dengue Case|Chawkbazar|Lane 2, House 8|Patient (Age 29) high fever 4 days, NS1 positive|Critical|Referred to hospital & flagged platelet need
+603|volunteer_01|Flood|Flood Hazard|Sylhet-4|Surma Embankment North|Water level rising 1.5 ft near school shelter|High|Placed sandbags & alerted shelter team

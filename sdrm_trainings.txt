@@ -1,0 +1,4 @@
+401|Emergency CPR & First-Aid Basics (Webinar)|First Aid|0|0.00|2026-12-15 08:00 PM|2 Hours|Google Meet (meet.sdrm.bd/cpr-live)|200|68|Active|Live interactive online session on CPR, bleeding control & shock triage.
+402|Aedes Control & Dengue Triage Masterclass|Dengue|0|0.00|2026-12-19 07:30 PM|90 Mins|Zoom Live (zoom.sdrm.bd/dengue-101)|150|49|Active|Online workshop on platelet danger signs, fogging safety & donor matching.
+403|Hands-On Swift-Water Flood Rescue Bootcamp|Flood|1|500.00|2026-12-23 09:00 AM|2 Days|Hatirjheel Water Training Jetty Dhaka|40|18|Active|Practical rescue boat handling, life-jacket drill & field kit included.
+404|Fire Extinguisher & Burn Evacuation Drill|Fire|1|350.00|2026-12-28 10:00 AM|1 Day|DIU Smart City Open Field Ashulia|60|24|Active|Live extinguisher operation, smoke evacuation & printed certificate.

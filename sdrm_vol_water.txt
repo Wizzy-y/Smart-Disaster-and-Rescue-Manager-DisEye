@@ -1,0 +1,3 @@
+801|rafi_citizen|Dengue|Mirpur-10|Road 4, Behind Primary School|Clogged drain & stagnant rainwater with larvae|Unassigned|Reported
+802|citizen_09|Dengue|Uttara-7|Sector 7, Park Lane Alley|Discarded tires & plastic drums holding rainwater|volunteer_01|Sprayed
+803|faisal_bd|Post-Flood|Sylhet-3|Station Road Lowland Alley|Receding floodwater pool contaminated with waste|Unassigned|Reported

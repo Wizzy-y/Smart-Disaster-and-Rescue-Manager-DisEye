@@ -1,0 +1,13 @@
+dynamic_modules,1
+flood_module,1
+dengue_module,1
+fire_module,1
+weather_monitor,1
+diseye_ai,1
+sos_feature,1
+missing_feature,1
+call_center,1
+feedback_feature,1
+donation_portal,1
+public_campaigns,1
+training_academy,1

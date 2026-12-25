@@ -1,0 +1,5 @@
+1|Mirpur-10 & Kazipara|48|High Risk|Dense residential blocks, multiple construction sites
+2|Mugda & Bashabo|36|High Risk|High patient admission rate near Mugda Medical
+3|Uttara Sector 7|19|Moderate Risk|Ongoing fogging drive and drain cleanup
+4|Dhanmondi Lake Zone|8|Low Risk|Regular larvicide spraying active
+5|Gulshan-2 Diplomatic Zone|2|Cleaned / Safe|All stagnant water spots cleared & verified

@@ -1,0 +1,8 @@
+Sylhet,27,92,28,145,Surma,+48,Heavy Flash Rain,Signal 4 (Local Warning)
+Sunamganj,26,94,32,162,Surma,+65,Extreme Monsoon,Signal 5 (Danger)
+Feni,28,90,38,138,Muhuri,+52,Severe Waterlogging,Signal 5 (Danger)
+Coxs Bazar,29,88,54,110,Bay Coast,+30,Rough Sea & Squall,Signal 6 (Danger)
+Chattogram,29,85,42,88,Karnaphuli,+12,Gusty Wind & Rain,Signal 4 (Warning)
+Kurigram,27,89,24,95,Teesta,+22,Rising River Level,Signal 3 (Caution)
+Cumilla,28,86,30,104,Gumti,+18,Heavy Downpour,Signal 3 (Caution)
+Dhaka,31,74,14,18,Buriganga,-45,Partly Cloudy,No Signal

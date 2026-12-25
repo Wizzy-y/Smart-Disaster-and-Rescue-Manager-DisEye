@@ -1,0 +1,3 @@
+1001|volunteer_01|Tanvir Ahmed|01711-223344|Sylhet Sadar|All-Disaster|First Aid, Boat Rescue, Fogging|Available|Approved|14
+1002|sadia_vol|Sadia Islam|01819-556677|Chawkbazar|Medical & Fire|Medical Triage, Fire Evacuation, Relief|On Mission|Approved|11
+1003|rafi_citizen|Rafiul Hasan|01622-889900|Mirpur-10|Flood & Dengue|Swimming, Crowd Control, Survey|Available|Pending Approval|0

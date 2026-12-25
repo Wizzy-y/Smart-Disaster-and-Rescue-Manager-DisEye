@@ -1,0 +1,17 @@
+1,Abdul Karim,Parshuram Feni,Rescue / Boat Needed,14,Water reached roof level with 3 children trapped,High,Tanvir Speedboat Unit,In Progress
+2,Shirin Akter,Tahirpur Sunamganj,Medical Emergency,5,Pregnant patient needs urgent boat evacuation,High,Unassigned,Pending
+3,Mahmudul Haque,Companiganj Sylhet,Food & Water,22,Cut off for 36 hours no clean drinking water,Medium,Mehedi Relief Team,Assigned
+4,Rashed Mia,Chilmari Kurigram,Rescue / Boat Needed,8,Riverbank erosion near house need transport,Medium,Unassigned,Pending
+5,Anisur Rahman,Burichang Cumilla,Food & Water,6,Safely evacuated to school needs dry food packs,Low,Cumilla Youth Unit,Resolved
+6,rodela,dhaka mauwa,Medical Emergency,3,Water Pollution,Medium,Unassigned,Pending
+7,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: help),High,Unassigned,Pending
+8,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: help),High,Unassigned,Pending
+9,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / Last Known Area,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: Manual Safety Timer Expired),High,Unassigned,Pending
+10,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: help),High,Unassigned,Pending
+11,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: 4 man stuck),High,Unassigned,Pending
+12,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: he is stuck ),High,Unassigned,Pending
+13,Use1,Dhaka,General Flood Emergency,4,Stuck in fire at kacchi bhai mirpur,High,Unassigned,Pending
+14,use2,dhaka,Rescue / Boat Needed,2,need boat,Medium,Unassigned,Pending
+15,use,dhaka,Medical Emergency,2,We need aid,High,Unassigned,Pending
+16,use1,khulna,Food & Water,20,Lack of Pure Water Due to flood,Low,Unassigned,Pending
+17,AUTO-SOS (Dead Man Switch),Auto-Ping GPS / DisEye Chat Distress,Emergency Distress / Trapped,1,DEAD MAN SWITCH AUTO-SOS (Trigger: bachao amare please),High,Unassigned,Pending

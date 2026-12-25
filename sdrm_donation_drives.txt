@@ -1,0 +1,4 @@
+1|Flood Emergency Relief|Dry food, clean water & rescue boats for Sylhet and Feni|100000.00|2026-12-31|Active
+2|Embankment Repair Fund|Emergency geo-bag dumping & dam reconstruction|80000.00|2026-12-31|Active
+3|Medical & Dengue Aid|Platelet support, ORS saline & emergency hospital aid|50000.00|2026-12-25|Active
+4|General Rescue Operations|24/7 volunteer gear, fuel & rapid relief reserve|40000.00|2027-01-15|Completed

@@ -1,0 +1,9 @@
+1,Muhuri River Main Embankment,Feni,Muhuri River,Critical Breach,Urgent Reconstruction,25,Under Repair,BWDB Feni Unit-1
+2,Surma Flood Protection Dam,Sunamganj,Surma River,Severe Erosion,Geo-bag & Concrete Block,45,Under Repair,Sylhet Eng Team
+3,Teesta Right Bank Dam,Kurigram,Teesta River,Weak / Cracks,Slope Reinforcement,70,Under Repair,Northern Dam Unit
+4,Polder 32 Coastal Embankment,Khulna,Shibsa River,Critical Surge Risk,Height Elevation +2m,15,Reported,Pending Assignment
+5,Gumti Left Bank Embankment,Cumilla,Gumti River,Critical Leak,Emergency Sandbagging,40,Under Repair,Cumilla Relief Eng
+6,Jamuna River Protection Badh,Sirajganj,Jamuna River,Stable (Monitored),Routine Inspection,95,Completed,Sirajganj BWDB
+7,Padma Bridge 2,Dhaka,Padma,Weak / Cracks,Geo-bag & Sandbagging,0,Reported,Pending Inspection
+8,ada,sa,dsad,Weak / Cracks,New Construction / Elevation,0,Reported,Pending Inspection
+9,Khowai River Embankment,Sylhet,KhowaiRiver,Weak / Cracks,Urgent Reconstruction,0,Reported,Pending Inspection

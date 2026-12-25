@@ -1,0 +1,4 @@
+201|Flood|Critical|Sylhet Sadar Ward 4|Evacuate stranded families near Surma river bank|volunteer_01|Assigned
+202|Dengue|High|Mirpur Sector 10|Larvicide fogging spray & stagnant drain cleanup|volunteer_01|In Progress
+203|Fire|Critical|Chawkbazar Market Lane|Assist Fire Service 16163 & secure evacuation perimeter|sadia_vol|Pending
+204|Cyclone|High|Coxs Bazar Coastal Zone|Guide residents to cyclone shelter & distribute saline|volunteer_01|Assigned

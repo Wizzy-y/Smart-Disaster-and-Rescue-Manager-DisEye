@@ -1,0 +1,4 @@
+Nafis Rahman|O+|01711900101|Mirpur 14 Dhaka|1
+Tasnim Akter|A+|01819900202|Dhanmondi Dhaka|1
+Sabbir Hossain|B+|01911900303|Uttara Dhaka|1
+Mehnaz Karim|AB-|01612900404|Mohammadpur Dhaka|0

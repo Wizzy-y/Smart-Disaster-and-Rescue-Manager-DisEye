@@ -1,0 +1,172 @@
+2026-12-02 07:22:14,admin,Logged into SDRM
+2026-12-02 07:25:20,admin,Logged out
+2026-12-02 07:39:48,1,Completed Verified Relief Donation
+2026-12-02 15:31:22,System,Exported Visual HTML Report (sdrm_report.html)
+2026-12-02 15:32:17,Wizzy,Completed Verified Relief Donation
+2026-12-02 15:33:53,Citizen,Submitted Weather Hazard Report
+2026-12-02 19:29:58,System,Exported Visual HTML Report (sdrm_report.html)
+2026-12-02 19:30:34,faisal,Completed Verified Relief Donation
+2026-12-02 19:31:32,admin,Logged into SDRM
+2026-12-02 19:31:37,admin,Logged out
+2026-12-02 19:31:49,Faisal,Logged Call Center Callback Request
+2026-12-03 22:33:18,Rodela,Registered New Account
+2026-12-03 22:34:36,Rodela,Logged into SDRM
+2026-12-03 22:40:37,Rodela,Submitted Volunteer Recruitment Application
+2026-12-03 22:41:19,rodela,Submitted Flood SOS Request
+2026-12-03 22:43:15,FieldReport,New At-Risk Embankment Reported
+2026-12-03 22:53:05,System,Exported Visual HTML Report (sdrm_report.html)
+2026-12-03 22:55:28,Rodela,Submitted User Feedback
+2026-12-03 22:55:30,Rodela,Logged out
+2026-12-04 09:57:11,Rodela,Logged into SDRM
+2026-12-04 10:03:28,Rodela,Logged out
+2026-12-04 10:04:38,admin,Logged into SDRM
+[2026-12-04 10:05:23] | VOLUNTEER_HUB | admin | Assigned New Volunteer Field Mission
+2026-12-04 10:06:34,admin,Logged out
+2026-12-04 10:06:45,Ezio,Logged into SDRM
+2026-12-04 10:07:18,Ezio,Logged out
+2026-12-04 10:07:37,System,Exported Visual HTML Report (sdrm_report.html)
+2026-12-04 10:26:06,admin,Logged into SDRM
+2026-12-04 10:28:02,admin,Modified Feature Visibility
+2026-12-04 10:28:08,admin,Added New Dynamic Module
+2026-12-04 16:43:47,admin,Logged into SDRM
+2026-12-04 16:44:06,admin,Logged out
+2026-12-04 16:59:12,admin,Logged into SDRM
+2026-12-04 16:59:38,admin,Added New Dynamic Module
+2026-12-04 17:00:29,admin,Added New Dynamic Module
+2026-12-04 17:00:41,admin,Logged out
+2026-12-04 17:01:31,Rodela,Logged into SDRM
+2026-12-04 17:01:47,Rodela,Logged out
+2026-12-04 17:01:53,admin,Logged into SDRM
+2026-12-04 17:02:25,admin,Added New Dynamic Module
+2026-12-04 17:02:47,admin,Logged out
+2026-12-04 17:18:28,admin,Logged into SDRM
+2026-12-04 17:19:05,admin,Added New Dynamic Module
+2026-12-04 20:33:07,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-04 20:47:13,Rodela,Logged into SDRM
+2026-12-04 21:01:24,DisEye DeadManSwitch,Armed and Safely Disarmed by User
+2026-12-04 21:02:07,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-04 21:03:13,DisEye DeadManSwitch,Armed and Safely Disarmed by User
+2026-12-04 21:03:27,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-04 21:09:15,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-05 06:47:25,Rodela,Logged into SDRM
+2026-12-05 06:57:00,Rodela,Logged out
+2026-12-05 07:05:46,Rodela,Logged into SDRM
+2026-12-05 07:08:14,Rodela,Logged into SDRM
+2026-12-05 07:10:11,Rodela,Logged out
+2026-12-05 07:11:11,Rodela,Logged into SDRM
+2026-12-05 07:12:57,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-05 07:13:22,Rodela,Submitted User Feedback
+2026-12-05 07:17:53,Rodela,Logged out
+2026-12-05 19:04:44,admin,Logged into SDRM
+2026-12-05 19:05:58,admin,Logged out
+2026-12-05 19:06:14,Rodela,Logged into SDRM
+2026-12-05 19:06:59,Rodela,Logged out
+2026-12-06 19:01:52,Anonymous Donor,Completed Verified Relief Donation
+2026-12-06 19:06:04,admin,Logged into SDRM
+2026-12-06 19:13:08,admin,Modified Feature Visibility
+2026-12-06 19:22:51,admin,Logged out
+2026-12-06 19:36:08,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-06 19:37:47,Fatiha,[CAMPAIGN] Booked-Paid-Campaign - Charity Acoustic Night for Sylhet Relief
+2026-12-06 19:38:30,admin,Logged into SDRM
+2026-12-06 19:44:52,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-06 19:46:00,Admin,Disbursed Relief Funds
+2026-12-06 19:46:53,admin,Logged out
+2026-12-06 20:01:43,Rodela,Logged into SDRM
+2026-12-06 20:09:17,Rodela,Logged out
+2026-12-06 20:13:20,admin,Logged into SDRM
+2026-12-06 20:14:39,admin,Logged out
+2026-12-06 20:15:03,admin,Logged into SDRM
+2026-12-06 20:16:29,Admin,[BUSINESS-SAAS] Issued-SaaS-License - asdasd
+2026-12-06 20:16:56,Admin,[BUSINESS-SAAS] Deleted-SaaS-License - asdasd
+2026-12-06 20:18:42,admin,Modified Feature Visibility
+2026-12-06 20:18:44,admin,Logged out
+2026-12-06 20:28:11,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-07 12:15:09,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-07 12:16:12,admin,Logged into SDRM
+2026-12-07 12:17:32,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-07 12:18:45,admin,Logged into SDRM
+2026-12-07 12:19:10,admin,Modified Feature Visibility
+2026-12-07 12:19:17,admin,Added New Dynamic Module
+2026-12-07 12:19:26,admin,Updated Central Pre-Disaster Alert
+2026-12-07 12:19:43,admin,Logged out
+2026-12-07 12:19:49,Rodela,Logged into SDRM
+2026-12-07 12:20:20,FieldReport,New At-Risk Embankment Reported
+2026-12-07 12:20:40,Rodela,Logged out
+2026-12-07 12:26:45,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-07 12:28:52,Rodela,Logged into SDRM
+2026-12-07 12:43:00,Faisal,[CAMPAIGN] Booked-Paid-Campaign - Charity Acoustic Night for Sylhet Relief
+2026-12-07 12:43:41,Rodela,Logged into SDRM
+2026-12-07 12:45:13,Rodela,Logged out
+2026-12-07 12:45:17,admin,Logged into SDRM
+2026-12-14 15:11:35,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-14 15:12:03,System,Exported SDRM v4.0 Visual HTML Dashboard
+2026-12-14 15:35:01,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-14 15:36:45,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-14 15:40:22,Ahmad,Logged Call Center Callback Request
+2026-12-14 15:41:28,use1,Registered New Account
+2026-12-14 15:41:50,use1,Reset Password via Recovery
+2026-12-14 15:42:13,use1,Logged into SDRM
+2026-12-14 15:42:53,User,Submitted Volunteer Recruitment Application
+2026-12-14 15:43:53,Use1,Submitted Flood SOS Request
+2026-12-14 15:44:17,use2,Submitted Flood SOS Request
+2026-12-14 15:44:51,use,Submitted Flood SOS Request
+2026-12-14 15:45:15,use1,Submitted Flood SOS Request
+2026-12-14 15:45:29,Reporter,Filed Missing-Person Report
+2026-12-14 15:46:13,Reporter,Filed Missing-Person Report
+2026-12-14 15:48:55,FieldReport,New At-Risk Embankment Reported
+2026-12-14 15:49:56,use1,Submitted Dynamic Module SOS
+2026-12-14 15:54:02,DisEye DeadManSwitch,Auto-Dispatched CRITICAL Priority-1 SOS
+2026-12-14 15:54:43,Use1,Completed Verified Relief Donation
+2026-12-14 15:55:26,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-14 15:57:37,use1,Submitted User Feedback
+2026-12-14 15:57:39,use1,Logged out
+2026-12-14 15:57:46,admin,Logged into SDRM
+2026-12-14 16:00:08,Admin,[BUSINESS-SAAS] Updated-SaaS-License - Inactive
+2026-12-14 16:06:00,Admin,[BUSINESS-SAAS] Changed-SaaS-Status - BRAC Humanitarian Response
+2026-12-14 16:06:29,Admin,[BUSINESS-SAAS] Changed-SaaS-Status - Inactive
+2026-12-14 16:06:43,Admin,[BUSINESS-SAAS] Exported-TXT-Report - sdrm_sustainability_report.txt
+2026-12-14 16:07:29,admin,Modified Feature Visibility
+2026-12-14 16:08:30,admin,Updated Central Pre-Disaster Alert
+2026-12-14 16:09:16,admin,Added New Dynamic Module
+2026-12-14 16:09:26,sadasd,Submitted Dynamic Module SOS
+2026-12-14 16:09:44,Admin,Updated Dynamic Module Case
+2026-12-14 16:24:28,admin,Logged out
+2026-12-14 16:37:57,admin,Logged into SDRM
+2026-12-14 16:39:20,admin,Added New Dynamic Module
+2026-12-14 16:39:30,admin,Added New Dynamic Module
+2026-12-14 16:41:53,0,Submitted Dynamic Module SOS
+2026-12-14 16:43:04,Admin,Logged Call Center Callback Request
+2026-12-14 16:43:15,Admin,Updated Call Center Ticket Status
+2026-12-14 16:43:23,Admin,Updated Call Center Ticket Status
+2026-12-14 16:45:56,Admin,Disbursed Relief Funds
+2026-12-14 16:47:25,admin,Logged out
+2026-12-14 20:21:01,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-14 20:25:06,vol,Registered New Account
+2026-12-14 20:26:00,admin,Logged into SDRM
+2026-12-14 20:34:20,admin,Logged out
+2026-12-14 20:37:56,use1,Logged into SDRM
+2026-12-14 20:39:59,use1,Logged out
+2026-12-14 20:40:18,use1,Logged into SDRM
+2026-12-14 21:18:23,use1,Logged out
+2026-12-14 21:22:31,Anonymous Donor,Completed Verified Relief Donation
+2026-12-14 22:09:16,use1,Logged into SDRM
+2026-12-14 22:13:46,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-14 22:25:02,use1,Logged out
+2026-12-14 22:27:37,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-14 22:28:26,use1,Logged into SDRM
+2026-12-14 22:30:03,use1,Logged out
+2026-12-14 22:30:08,admin,Logged into SDRM
+2026-12-14 22:30:27,admin,Modified Feature Visibility
+2026-12-14 22:30:29,admin,Logged out
+2026-12-15 06:37:54,System,Exported SDRM v4.5 Summary Report (TXT)
+2026-12-15 06:39:42,admin,Logged into SDRM
+2026-12-15 06:42:24,admin,Modified Feature Visibility
+2026-12-15 06:42:25,admin,Logged out
+2026-12-15 06:42:30,use1,Logged into SDRM
+2026-12-15 06:42:43,use1,Logged out
+2026-12-15 06:42:47,admin,Logged into SDRM
+2026-12-15 06:42:55,admin,Modified Feature Visibility
+2026-12-15 06:43:02,admin,Logged out
+2026-12-15 06:46:31,admin,Logged into SDRM
+2026-12-15 06:47:04,admin,Modified Feature Visibility
+2026-12-15 06:47:07,admin,Logged out

@@ -1,0 +1,25 @@
+Corona Virus,Patients,Under Maintainance
+Corona Virus,Symptom & Isolation Guide,Isolate immediately, monitor fever/breathing, and wear a mask.
+Corona Virus,Hospital & ICU Support,Contact nearby designated isolation ward or health hotline 16263.
+Corona Virus,Emergency Medical & Medicine Request,Request urgent medicine, oxygen, or ambulance via SOS/Call Center.
+Cyclone,Pre-Disaster (Alerts & Shelters),Check early warnings, move to safe shelter, pack dry food and water.
+Cyclone,During-Disaster (SOS & Rescue),Submit emergency SOS with exact location and affected people count.
+Cyclone,Post-Disaster (Missing & Relief),Report missing persons and coordinate relief/medical aid.
+Corona,Symptom & Isolation Guide,Isolate immediately, monitor fever/breathing, and wear a mask.
+Corona,Hospital & ICU Support,Contact nearby designated isolation ward or health hotline 16263.
+Corona,Emergency Medical & Medicine Request,Request urgent medicine, oxygen, or ambulance via SOS/Call Center.
+Corona Virus,Symptom & Isolation Protocol,Isolate suspected cases immediately wear a mask and monitor fever or breathing.
+Corona Virus,Hospital & ICU Escalation,Coordinate with nearest isolation ward or call DGHS hotline 16263.
+Corona Virus,Medicine & Oxygen Supply,Request emergency oxygen ambulance or medical kit through Incident Queue.
+Corona Virus,Symptom & Isolation Protocol,Isolate suspected cases immediately wear a mask and monitor fever or breathing.
+Corona Virus,Hospital & ICU Escalation,Coordinate with nearest isolation ward or call DGHS hotline 16263.
+Corona Virus,Medicine & Oxygen Supply,Request emergency oxygen ambulance or medical kit through Incident Queue.
+
+Earthquake,Early Warning & Evacuation,Monitor BMD 1090 alerts secure dry food water and relocate to nearest safe zone.
+Earthquake,Active Rescue & SOS Dispatch,Log exact location headcount and critical hazards in the live SOS queue.
+Earthquake,Post-Impact Relief & Recovery,Verify utility safety check missing persons and coordinate relief kits.
+
+Nipah Virus,Immediate Evacuation & Containment,Evacuate structure via stairs shut off gas/power and stay upwind of hazard.
+Nipah Virus,Fire & Hazmat Dispatch,Call 16163 / 999 immediately and log structural/casualty details.
+Nipah Virus,Perimeter & Damage Assessment,Keep bystanders outside safety cordon until clearance is confirmed.
+Nipah Virus,Isolation & Care,Isolate suspected cases wear mask and call DGHS 16263.

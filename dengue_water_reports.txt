@@ -1,0 +1,4 @@
+1|Mirpur-10, Road 4 (Behind Primary School)|Clogged drain & stagnant rainwater with larvae|rafi_citizen|Reported|Unassigned
+2|Uttara Sector 7, Park Lane Alley|Discarded tires & plastic buckets holding water|citizen_09|Sprayed|volunteer_01
+3|Dhanmondi Road 27, Construction Basement|Deep stagnant rainwater pool near residential block|faisal_bd|Reported|Unassigned
+4|Mugda Medical College Back Gate Drain|Blocked municipal drain requiring larvicide|nadia_dhk|Cleared|sadia_vol

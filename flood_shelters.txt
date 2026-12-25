@@ -1,0 +1,6 @@
+1,Sylhet Govt High School Shelter,Mirabazar Sylhet,01711000111,500,180,Available
+2,Sunamganj Sadar Cyclone Shelter,Sadar Hospital Road Sunamganj,01822000222,350,310,Limited
+3,Feni Central Flood Relief Center,Station Road Feni,01933000333,400,400,Full
+4,Kurigram Collectorate Shelter,Chilmari Road Kurigram,01744000444,450,165,Available
+5,Cumilla Victoria College Relief Camp,Kandirpar Cumilla,01655000555,600,470,Limited
+6,Khulna Polder-32 Emergency Center,Dacope Upazila Khulna,01866000666,300,95,Available

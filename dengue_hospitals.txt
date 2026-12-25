@@ -1,0 +1,5 @@
+1|Mugda Medical College & Hospital|Mugda, Dhaka|24|4|Limited|NS1 + CBC 24/7 (Govt Free / BDT 100)|02-7275021
+2|Dhaka Medical College Hospital (DMCH)|Bakshibazar, Dhaka|18|2|Limited|Dedicated Dengue Ward + NS1/CBC 24/7|02-55165088
+3|DNCC Dedicated Dengue Hospital|Mohakhali, Dhaka|65|12|Available|24/7 Dengue Desk, NS1, CBC & Platelet Support|01713-091936
+4|Kurmitola General Hospital|Cantonment / Uttara|32|5|Available|NS1 Antigen & CBC Lab (08:00 AM - 10:00 PM)|02-55062388
+5|Popular Diagnostic & Hospital|Dhanmondi-2, Dhaka|10|3|Limited|24/7 NS1 + CBC + Apheresis Platelet Unit|10636

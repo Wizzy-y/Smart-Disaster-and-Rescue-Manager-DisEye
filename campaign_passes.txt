@@ -1,0 +1,2 @@
+[2026-12-06] PASS: CMP-PAID-6710 | Event: Charity Acoustic Night for Sylhet Relief | Name: Fatiha (01233) | Pay: bKash (BDT 350.00)
+[2026-12-07] PASS: CMP-PAID-5873 | Event: Charity Acoustic Night for Sylhet Relief | Name: Faisal (0121212) | Pay: bKash (BDT 350.00)

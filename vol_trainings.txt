@@ -1,0 +1,4 @@
+401|Swift-Water Flood Rescue & Boat Handling|Flood|3 Days|Completed
+402|Aedes Larvae Control & Safe Fogging Operation|Dengue|1 Day|Available
+403|Structural Fire Evacuation & Smoke First Aid|Fire|2 Days|Available
+404|Emergency CPR & Mass-Casualty Triage|First Aid|2 Days|Enrolled

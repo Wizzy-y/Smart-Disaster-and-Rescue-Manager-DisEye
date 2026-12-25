@@ -1,0 +1,5 @@
+CMP-FREE-3104|101|Dhaka Clean Drain & Dengue Rally|Tanvir Ahmed|01711-223344|FREE|0.00|2026-12-03
+CMP-PAID-6219|103|Charity Acoustic Night for Sylhet Relief|Sadia Islam|01819-556677|bKash|350.00|2026-12-04
+CMP-PAID-6285|104|Fire Safety & Extinguisher Live Expo|Mehedi Hasan|01911-665544|Nagad|200.00|2026-12-05
+CMP-PAID-6710|103|Charity Acoustic Night for Sylhet Relief|Fatiha|01233|bKash|350.00|2026-12-06
+CMP-PAID-5873|103|Charity Acoustic Night for Sylhet Relief|Faisal|0121212|bKash|350.00|2026-12-07

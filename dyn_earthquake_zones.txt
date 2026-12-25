@@ -1,0 +1,1 @@
+1,Earthquake Primary Emergency Shelter,District Govt College Ground,1090,500,80,Available

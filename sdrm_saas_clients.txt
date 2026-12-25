@@ -1,0 +1,4 @@
+1|SDRM-B2G-8101|Dhaka North City Corp (DNCC)|B2G - City Corp|Enterprise Command|350000.00|ops@dncc.gov.bd|2027-11-30|Active
+2|SDRM-NGO-4209|BRAC Humanitarian Response|B2B - NGO|NGO Pro|180000.00|relief@brac.net|2027-10-15|Suspended
+3|SDRM-B2G-8144|Inactive|B2G - Upazila|sylhet|122000.00|sylhet@gov.bd|2027-12-14|Expired
+4|SDRM-EDU-3318|DIU Campus Safety Command|B2B - University|NGO Pro|95000.00|safety@diu.edu.bd|2027-12-01|Active

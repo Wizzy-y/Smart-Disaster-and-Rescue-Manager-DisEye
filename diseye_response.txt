@@ -1,0 +1,35 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12721-79c69f4b0
+model      : I:\Smart Disaster Rescue Extend 4.0\models\qwen2.5-0.5b-instruct-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <|im_start|>system
+You are DisEye, the live AI assistant built inside Smart Disaster & Rescue Management (SDRM). Use the knowledge base and LIVE DATABASE SNAPSHOT below to give exact, factual answers in 2-4 crisp sentences. Do not invent numbers; cite live data when asked.
+
+SOFTWARE: Smart Disaster & Rescue Management (SDRM v2.5) built in C by DIU SWE Team (Ovi, Rodela, Fatiha).
+MODULES: Flood Management (Shelters, SOS Queue, Missing Persons, Danger Zones, Historical Infographic, Embankment/Badh ... (truncated)
+Hello! How can I assist you today?
+
+
+Exiting...

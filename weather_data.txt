@@ -1,0 +1,4 @@
+Dhaka,31,74,14,Partly Cloudy,No Signal
+Sylhet,28,88,22,Heavy Rain,Signal 2 (Cautionary)
+Chattogram,29,85,35,Gusty Wind,Signal 3 (Local Cautionary)
+Coxs Bazar,30,86,42,Rough Sea & Rain,Signal 4 (Local Warning)

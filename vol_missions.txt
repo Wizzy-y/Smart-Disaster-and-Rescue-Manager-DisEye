@@ -1,0 +1,5 @@
+201|Flood|Sylhet Sadar Ward 4|Evacuate stranded families near Surma river bank|volunteer_01|Assigned
+202|Dengue|Mirpur Sector 10 Dhaka|Aedes fogging spray and stagnant water cleanup|volunteer_01|In Progress
+203|Fire|Chawkbazar Market Lane Dhaka|Assist fire service units and clear safety perimeter|sadia_vol|Pending
+204|Flood|Parshuram Relief Camp Feni|Distribute dry food packs and ORS saline|mahmud_vol|Completed
+205|N/A|N/A|N/A|N/A|Assigned
