@@ -1,0 +1,32 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+*.dSYM/
+
+# Large local AI model weights & runner binaries
+models/
+llama-bin/
+*.gguf
+*.bin
+
+# Temporary AI prompt / response artifacts
+diseye_prompt.txt
+diseye_response.txt
+
+# IDE / editor & OS junk
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Optional: uncomment if you want to exclude local test runs/exports
+# sdrm_v4_report.txt
+# audit_log.txt
